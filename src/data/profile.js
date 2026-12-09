@@ -19,4 +19,8 @@ export const profile = {
     'Databases & Design Tools: MySQL Workbench, Figma',
     'Automation & Software Literacy: Microsoft Power Automate (Desktop & Cloud), Microsoft Office',
     'Version Control: Git, GitHub'],
+
+  email: 'mcpionan@student.apc.edu.ph',
+  github: 'https://github.com/mcpionan',
+  linkedin: 'https://www.linkedin.com/in/ma-isabel-pionan-418435378',
 };
