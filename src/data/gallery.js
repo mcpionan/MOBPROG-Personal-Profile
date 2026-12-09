@@ -15,7 +15,7 @@ import pic14 from '../assets/images/pic14.jpg';
 import pic15 from '../assets/images/pic15.jpg';
 import pic16 from '../assets/images/pic16.jpg';
 import pic17 from '../assets/images/pic17.jpg';
-import pic18 from '../assets/images/pic19.jpg';
+import pic18 from '../assets/images/pic18.jpg';
 import pic19 from '../assets/images/pic19.jpg';
 import pic20 from '../assets/images/pic20.jpg';
 
