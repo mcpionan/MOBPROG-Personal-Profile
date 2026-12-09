@@ -2,7 +2,7 @@ import Card from '../components/Card.jsx';
 import LegacyBadge from '../components/LegacyBadge.jsx';
 import withLogger from '../components/withLogger.jsx';
 import { profile } from '../data/profile.js';
-import profilePicture from '../assets/images/profile.svg';
+import profilePicture from '../assets/images/profile.png';
 import styles from './About.module.css';
 
 const About = () => {
