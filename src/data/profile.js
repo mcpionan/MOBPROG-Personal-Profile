@@ -5,7 +5,8 @@ export const profile = {
   year: '2nd Year',
   school: 'Asia Pacific College',
   bio: [
-    'Hi! I am Ma. Isabel C. Pionan, a 20-year old second year college student under the program BSIT at APC. I live in Taguig City, Philippines.',
+    'Hi! I am Ma. Isabel C. Pionan, a 20-year old second year college student under the program BSIT at APC. I live in Taguig City, Philippines. ',
+    'I am an aspiring front-end developer and cloud engineer.'
   ],
   interests:
     'My interests include playing video games, cats, anime, cosplay, art, and music.',
