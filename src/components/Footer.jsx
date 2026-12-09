@@ -1,6 +1,5 @@
 import styles from './Footer.module.css';
 
-// Resource documentation (rubric criterion 6): every library, tutorial and asset is credited here.
 const Footer = () => (
   <footer className={styles.footer}>
     <p>

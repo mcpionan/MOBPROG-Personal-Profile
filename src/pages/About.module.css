@@ -9,7 +9,7 @@
   max-width: 240px;
   height: auto;
   margin: 0 auto;
-  border: 2px solid var(--border);
+  border: 2px solid #92b7a6;
   border-radius: 12px;
 }
 
@@ -18,7 +18,7 @@
   gap: 1.5rem;
   margin-top: 1.5rem;
   padding-top: 1.5rem;
-  border-top: 2px solid var(--border);
+  border-top: 2px solid #92b7a6;
 }
 
 .column h2 {
@@ -30,7 +30,7 @@
 }
 
 .school + .school {
-  border-top: 2px dashed var(--border);
+  border-top: 2px dashed #92b7a6;
 }
 
 .skills {
@@ -59,7 +59,7 @@
 
   .column:first-child {
     padding-right: 2rem;
-    border-right: 2px solid var(--border);
+    border-right: 2px solid #92b7a6;
   }
 
   .column:last-child {

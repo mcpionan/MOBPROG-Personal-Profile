@@ -10,7 +10,7 @@ const ProjectCard = ({ title, course, status, description, mode, onOpen, childre
   }
 
   const cardStyle = {
-    borderColor: mode === 'dark' ? 'rgba(242, 169, 0, 0.45)' : 'rgba(0, 51, 102, 0.3)',
+    borderColor: mode === 'dark' ? 'rgba(146, 183, 166, 0.45)' : 'rgba(0, 51, 102, 0.3)',
   };
 
   return (
